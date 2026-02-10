@@ -1,0 +1,33 @@
+MAD,little rug at the door,[M]AT
+MAD,instrument swung at sports,B[A]T
+MAD,tiny speck,BI[T]
+MAD,baby neckwear,[B]IB
+MAD,protects internal organs,RI[B]
+MAD,fix a competition,R[I]G
+MAD,bit of old clothes,[R]AG
+MAD,short term for a type of publication,[M]AG
+MAD,a fashionable container,BA[G]
+MAD,where alcohol is served,[B]AR
+MAD,with great distance,FAR
+EAR,Have a burger,[E]AT
+EAR,Fashion in your head,[H]AT
+EAR,Warmed the bench,SA[T]
+EAR,__ Andreas Fault,[S]AN
+EAR,A supporter,F[A]N
+EAR,In pair with games,F[U]N
+EAR,"JAWS warning sign",[F]IN
+EAR,Cousin, grandparents, etc.,[K]IN
+EAR,A can for garbage,B[I]N
+EAR,The big in London,[B]EN
+EAR,Asian currency,YEN
+HAY,Possess,[H]AS
+HAY,Can be unleaded,G[A]S
+HAY,Tracking device system,[G]PS
+HAY,Military operation,OP[S]
+HAY,To make a choice,[O]PT
+HAY,Quick to learn,A[P]T
+HAY,Expression of idea,AR[T]
+HAY,Present tense of ‘be’,[A]RE
+HAY,Naturally occurring mineral,O[R]E
+HAY,Lowest cardinal number,O[N]E
+HAY,Moral obligation to give someone,OWE

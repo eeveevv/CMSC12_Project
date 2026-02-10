@@ -1,0 +1,36 @@
+BURGER,responsibility,[BU]RDEN
+BURGER,become solid,HARD[EN]
+BURGER,not very much,HAR[DL]Y
+BURGER,Joker's psychiatirst,HA[R]LE[Y]
+BURGER,you could play horatio in this play,[H]A[M]LET
+BURGER,stash your cash here,W[A]LLE[T]
+BURGER,having determination,[W]ILLED
+BURGER,cultivated the soil,T[IL]LED
+BURGER,shelved,TA[BL]ED
+BURGER,assigned a specific to-do,[T]ASKE[D]
+BURGER,blown when you lose your temper,[G]ASKE[T]
+BURGER,lie exposed to warmth and light,BASKED
+SUMMER,any digit,[N]U[M]BER
+SUMMER,rain boot material,R[U]BBE'R
+SUMMER,loser's complaint: we were ____, RO[BB]ED
+SUMMER,wowed a heavy metal crown, [R]OCKE[D]
+SUMMER,what you screw a bulb into,SO[CK]ET
+SUMMER,poem with 14 lines,[S]O[N]NET
+SUMMER,a type of wasp,[H]ORNE[T]
+SUMMER,a rectangle has 4 of this,[C]ORNE[R]
+SUMMER,the world's third largest island,[B]ORNE[O]
+SUMMER,part of our eyes,COR[N]E[A]
+SUMMER,early shapewear,C[O]RSE[T]
+SUMMER,under a spell,CURSED
+FLIGHT,how tall you are,[HE]IGHT
+FLIGHT,sudden feeling of fear,FRIG[HT]
+FLIGHT,extremely cold,[F]RIGI[D]
+FLIGHT,the place where something begins,OR[IG]IN
+FLIGHT,make someone a minister,O[RD]AIN
+FLIGHT,get a hold of,O[B]TAI[N]
+FLIGHT,culinary name for cattle tail,[OX]TAIL
+FLIGHT,clean and refurbish a car,DETA[IL]
+FLIGHT,unhook,DETA[CH]
+FLIGHT,apprehend,[D]ETAI[N]
+FLIGHT,sales industry,RE[TA]IL
+FLIGHT,cringe in disgust,RECOIL

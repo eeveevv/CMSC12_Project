@@ -1,0 +1,33 @@
+CHANT,any boxer who earned a belt,[CH]AMP
+CHANT,passport imprint,ST[AM]P
+CHANT,with a great incline,ST[EE]P
+CHANT,what's left after a tree is cut down,[ST]UMP
+CHANT,full-rounded form,PLU[MP]
+CHANT,use tweezers,[PL]UCK
+CHANT,prepare corn cobs for cooking,[SH]UCK
+CHANT,delivery automobile,[T]RUC[K]
+CHANT,martial artist: ____ Lee,BR[U]C[E]
+CHANT,sun-dried clay used in building,[B]RICK
+CHANT,to deceive or outwit,TRICK
+SIREN,clothing material,LI[N]E[N]
+SIREN,metric unit of capacity,[LI]TER
+SIREN,to join an event,[E]N[T]ER
+SIREN,logically conclude,I[NF]ER
+SIREN,colder and more slippery,[IC]EIR
+SIREN,a person whose sport is gliding on snow,SKI[ER]
+SIREN,mini or maxi wear,S[K]I[R]T
+SIREN,mother teresa is one,S[A]IN[T]
+SIREN,to prick painfully,[ST]ING
+SIREN,to twist something damp,WRI[NG]
+SIREN,where watch is worn,WRIST
+PANTS,they have 10 fingers in them,[H]AND[S]
+PANTS,black and white bear,PAN[DA]
+PANTS,____! at the disco,PA[N]I[C]
+PANTS,place for outdoor dining,[P]ATI[O]
+PANTS,ancient roman language,L[AT]IN
+PANTS,to gain access to a computer system or program,[L]O[G]IN
+PANTS,a dc comics character,[RO]BIN
+PANTS,home in the woods,C[AB]IN
+PANTS,sequence of items,CHA[IN]
+PANTS,quality of attracting people,[C]HAR[M]
+PANTS,to possess something in common with others,SHARE
